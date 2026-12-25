@@ -1,0 +1,19 @@
+<!-- Downloads the original source, which isn't kept in this repo. Run once: dotnet msbuild get-original.proj -->
+<Project DefaultTargets="Get">
+  <!-- EpicRangeTime's repo. Only the server code, not the bundles. -->
+  <PropertyGroup>
+    <Url>https://github.com/EpicRangeTime/EpicRangeTime-Weapons.git</Url>
+    <Commit>e6086869a6f7fba1faecaf870348ff67293849a2</Commit>
+  </PropertyGroup>
+  <Target Name="Get">
+    <RemoveDir Directories="$(MSBuildThisFileDirectory)original" />
+    <Exec Command="git init -q original" WorkingDirectory="$(MSBuildThisFileDirectory)" />
+    <Exec Command="git -C original remote add origin $(Url)" WorkingDirectory="$(MSBuildThisFileDirectory)" />
+    <Exec Command="git -C original config remote.origin.promisor true" WorkingDirectory="$(MSBuildThisFileDirectory)" />
+    <Exec Command="git -C original config remote.origin.partialclonefilter blob:none" WorkingDirectory="$(MSBuildThisFileDirectory)" />
+    <Exec Command="git -C original sparse-checkout set --no-cone /EpicsAIO/**/*.cs" WorkingDirectory="$(MSBuildThisFileDirectory)" />
+    <Exec Command="git -C original fetch -q --depth 1 --filter=blob:none origin $(Commit)" WorkingDirectory="$(MSBuildThisFileDirectory)" />
+    <Exec Command="git -C original -c advice.detachedHead=false checkout -q $(Commit)" WorkingDirectory="$(MSBuildThisFileDirectory)" />
+    <Message Importance="high" Text="Got the original source" />
+  </Target>
+</Project>

@@ -1,0 +1,3347 @@
+{
+  "5eb8a73e2c5eae1c5118afcb": {
+    "itemTplToClone": "5c1780312e221602b66cc189",
+    "parentId": "55818add4bdc2d5b648b456f",
+    "handbookParentId": "5b5f740a86f77447ec5d7706",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "mods/scopes/leupold_d_evo.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.391,
+      "Width": 2,
+      "Height": 1,
+      "RarityPvE": "Rare",
+      "ItemSound": "mod",
+      "LootExperience": 15,
+      "ExamineExperience": 4,
+      "MergesWithChildren": true,
+      "CanSellOnRagfair": true,
+      "ConflictingItems": [
+        "5ae30bad5acfc400185c2dc4"
+      ],
+      "Ergonomics": -2,
+      "RaidModdable": false,
+      "ToolModdable": true,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false,
+      "IsAnimated": false,
+      "SightingRange": 800,
+      "CustomAimPlane": "",
+      "sightModType": "optic",
+      "ScopesCount": 1,
+      "AimSensitivity": [
+        [
+          0.12
+        ]
+      ],
+      "ModesCount": [
+        1
+      ],
+      "Zooms": [
+        [
+          6
+        ]
+      ],
+      "CalibrationDistances": [
+        [
+          50,
+          100,
+          150,
+          200,
+          250,
+          300
+        ]
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Leupold D-Evo off-axis 6x20 compact scope (BLK)",
+        "shortName": "D-Evo",
+        "description": "The D-EVO's unique design lets you move between your 1x red dot site and the 6x magnification D-EVO® by simply shifting your eye line–not your head. Now you can quickly move between close-quarter shots and mid-range shots with speed and accuracy."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_sight_rear"
+    ],
+    "fleaPriceRoubles": 26200,
+    "handbookPriceRoubles": 24000,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 500
+      }
+    ],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "PEACEKEEPER": {
+        "690c2a76efda1c3d78f26dc2": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 220,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    },
+    "masterySections": [
+      {
+        "Name": "M4",
+        "Templates": [
+          "4b81488c78c8a8ac7d37f9b9"
+        ]
+      }
+    ]
+  },
+  "a87b4ff0e4df1af49c4d48b7": {
+    "itemTplToClone": "5c1780312e221602b66cc189",
+    "parentId": "55818add4bdc2d5b648b456f",
+    "handbookParentId": "5b5f740a86f77447ec5d7706",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "mods/scopes/leupold_d_evo_fde.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.391,
+      "Width": 2,
+      "Height": 1,
+      "RarityPvE": "Rare",
+      "ItemSound": "mod",
+      "LootExperience": 15,
+      "ExamineExperience": 4,
+      "MergesWithChildren": true,
+      "CanSellOnRagfair": true,
+      "ConflictingItems": [
+        "5ae30bad5acfc400185c2dc4"
+      ],
+      "Ergonomics": -2,
+      "RaidModdable": false,
+      "ToolModdable": true,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false,
+      "IsAnimated": false,
+      "SightingRange": 800,
+      "CustomAimPlane": "",
+      "sightModType": "optic",
+      "ScopesCount": 1,
+      "AimSensitivity": [
+        [
+          0.12
+        ]
+      ],
+      "ModesCount": [
+        1
+      ],
+      "Zooms": [
+        [
+          6
+        ]
+      ],
+      "CalibrationDistances": [
+        [
+          50,
+          100,
+          150,
+          200,
+          250,
+          300
+        ]
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Leupold D-Evo off-axis 6x20 compact scope (FDE)",
+        "shortName": "D-Evo",
+        "description": "The D-EVO's unique design lets you move between your 1x red dot site and the 6x magnification D-EVO® by simply shifting your eye line–not your head. Now you can quickly move between close-quarter shots and mid-range shots with speed and accuracy."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_sight_rear"
+    ],
+    "fleaPriceRoubles": 26200,
+    "handbookPriceRoubles": 24000,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 500
+      }
+    ],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "PEACEKEEPER": {
+        "690c2a76efda1c3d78f26dc3": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 220,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    },
+    "masterySections": [
+      {
+        "Name": "M4",
+        "Templates": [
+          "4b81488c78c8a8ac7d37f9b9"
+        ]
+      }
+    ]
+  },
+  "bf8cf7b9d0f73ce039591c65": {
+    "itemTplToClone": "5c05293e0db83400232fff80",
+    "parentId": "ASSAULT_SCOPE",
+    "handbookParentId": "MOD_ASSAULT_SCOPE",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "mods/scopes/mgo_240_hs.bundle",
+        "rcid": ""
+      },
+      "Weight": 1.046,
+      "Zooms": [
+        [
+          6
+        ]
+      ],
+      "AimSensitivity": [
+        [
+          0.1
+        ]
+      ],
+      "CalibrationDistances": [
+        [
+          50,
+          100,
+          150,
+          200,
+          250,
+          300,
+          350,
+          400,
+          450
+        ]
+      ],
+      "Slots": [
+        {
+          "_name": "mod_scope",
+          "_id": "18bcc773541e064f3c92632c",
+          "_parent": "bf8cf7b9d0f73ce039591c65",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "58d39d3d86f77445bb794ae7",
+                  "616554fe50224f204c1da2aa",
+                  "5c7d55f52e221644f31bff6a",
+                  "616584766ef05c2ce828ef57",
+                  "577d128124597739d65d0e56",
+                  "615d8d878004cc50514c3233",
+                  "5b31163c5acfc400153b71cb",
+                  "5a33b652c4a28232996e407c",
+                  "5a33b2c9c4a282000c5a9511",
+                  "58d2664f86f7747fec5834f6",
+                  "57ae0171245977343c27bfcf",
+                  "558022b54bdc2dac148b458d",
+                  "58491f3324597764bc48fa02",
+                  "584924ec24597768f12ae244",
+                  "5b30b0dc5acfc400153b7124",
+                  "60a23797a37c940de7062d02",
+                  "5d2da1e948f035477b1ce2ba",
+                  "584984812459776a704a82a6",
+                  "570fd721d2720bc5458b4596",
+                  "64785e7c19d732620e045e15",
+                  "93efffa7844876067d81dca5",
+                  "6655df2d0169bf45a18535c8"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Trijicon ACOG TA648MGO-M240 6x32 scope (Black)",
+        "shortName": "TA648MGO-M240",
+        "description": "The TA648MGO-M240 6x48 ACOG is a Machine Gun Optic (MGO) designed specifically for the M240 weapon system. The MGO provides the shooter enhanced target identification and increased hit probability out to 1200 meters utilizing the Bullet Drop Compensator."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_scope",
+      "mod_scope_000",
+      "mod_scope_001"
+    ],
+    "fleaPriceRoubles": 20000,
+    "handbookPriceRoubles": 27663,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 500
+      }
+    ],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "PEACEKEEPER": {
+        "690c2a76efda1c3d78f26dc4": {
+          "barterSettings": {
+            "loyalLevel": 4,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 270,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    },
+    "masterySections": [
+      {
+        "Name": "M4",
+        "Templates": [
+          "4b81488c78c8a8ac7d37f9b9"
+        ]
+      }
+    ]
+  },
+  "09f8fed0abd75fbd0f81cd91": {
+    "itemTplToClone": "5c05293e0db83400232fff80",
+    "parentId": "ASSAULT_SCOPE",
+    "handbookParentId": "MOD_ASSAULT_SCOPE",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "mods/scopes/mgo_50_hs.bundle",
+        "rcid": ""
+      },
+      "Weight": 1.046,
+      "Zooms": [
+        [
+          6
+        ]
+      ],
+      "AimSensitivity": [
+        [
+          0.1
+        ]
+      ],
+      "CalibrationDistances": [
+        [
+          50,
+          100,
+          150,
+          200,
+          250,
+          300,
+          350,
+          400,
+          450
+        ]
+      ],
+      "Slots": [
+        {
+          "_name": "mod_scope",
+          "_id": "cd7ced1b0fd89ce7e2443f41",
+          "_parent": "09f8fed0abd75fbd0f81cd91",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "58d39d3d86f77445bb794ae7",
+                  "616554fe50224f204c1da2aa",
+                  "5c7d55f52e221644f31bff6a",
+                  "616584766ef05c2ce828ef57",
+                  "577d128124597739d65d0e56",
+                  "615d8d878004cc50514c3233",
+                  "5b31163c5acfc400153b71cb",
+                  "5a33b652c4a28232996e407c",
+                  "5a33b2c9c4a282000c5a9511",
+                  "58d2664f86f7747fec5834f6",
+                  "57ae0171245977343c27bfcf",
+                  "558022b54bdc2dac148b458d",
+                  "58491f3324597764bc48fa02",
+                  "584924ec24597768f12ae244",
+                  "5b30b0dc5acfc400153b7124",
+                  "60a23797a37c940de7062d02",
+                  "5d2da1e948f035477b1ce2ba",
+                  "584984812459776a704a82a6",
+                  "570fd721d2720bc5458b4596",
+                  "64785e7c19d732620e045e15",
+                  "93efffa7844876067d81dca5",
+                  "6655df2d0169bf45a18535c8"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Trijicon ACOG TA648MGO-M2 6x32 scope (Black)",
+        "shortName": "TA648MGO-M2",
+        "description": "The TA648MGO-M2 6x48 ACOG is a Machine Gun Optic (MGO) designed specifically for the .50 BMG M2 weapon system. The MGO provides the shooter enhanced target identification and increased hit probability out to 2000 meters utilizing the Bullet Drop Compensator."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_scope",
+      "mod_scope_000",
+      "mod_scope_001"
+    ],
+    "fleaPriceRoubles": 20000,
+    "handbookPriceRoubles": 27663,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 500
+      }
+    ],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "PEACEKEEPER": {
+        "690c2a76efda1c3d78f26dc5": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 270,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    },
+    "masterySections": [
+      {
+        "Name": "M4",
+        "Templates": [
+          "4b81488c78c8a8ac7d37f9b9"
+        ]
+      }
+    ]
+  },
+  "c3ad313c8108f49a65187daf": {
+    "itemTplToClone": "5c05293e0db83400232fff80",
+    "parentId": "ASSAULT_SCOPE",
+    "handbookParentId": "MOD_ASSAULT_SCOPE",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "mods/scopes/mgo_50_ch.bundle",
+        "rcid": ""
+      },
+      "Weight": 1.046,
+      "Zooms": [
+        [
+          6
+        ]
+      ],
+      "AimSensitivity": [
+        [
+          0.1
+        ]
+      ],
+      "CalibrationDistances": [
+        [
+          50,
+          100,
+          150,
+          200,
+          250,
+          300,
+          350,
+          400,
+          450
+        ]
+      ],
+      "Slots": [
+        {
+          "_name": "mod_scope",
+          "_id": "4ed3bfec5556d97b238ca975",
+          "_parent": "c3ad313c8108f49a65187daf",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "58d39d3d86f77445bb794ae7",
+                  "616554fe50224f204c1da2aa",
+                  "5c7d55f52e221644f31bff6a",
+                  "616584766ef05c2ce828ef57",
+                  "577d128124597739d65d0e56",
+                  "615d8d878004cc50514c3233",
+                  "5b31163c5acfc400153b71cb",
+                  "5a33b652c4a28232996e407c",
+                  "5a33b2c9c4a282000c5a9511",
+                  "58d2664f86f7747fec5834f6",
+                  "57ae0171245977343c27bfcf",
+                  "558022b54bdc2dac148b458d",
+                  "58491f3324597764bc48fa02",
+                  "584924ec24597768f12ae244",
+                  "5b30b0dc5acfc400153b7124",
+                  "60a23797a37c940de7062d02",
+                  "5d2da1e948f035477b1ce2ba",
+                  "584984812459776a704a82a6",
+                  "570fd721d2720bc5458b4596",
+                  "64785e7c19d732620e045e15",
+                  "93efffa7844876067d81dca5",
+                  "6655df2d0169bf45a18535c8"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Trijicon ACOG TA648-50 6x32 scope (Black)",
+        "shortName": "TA648-50",
+        "description": "The military’s need for a magnified, self-luminous tactical sight that enhances target identification and increases hit probability on extended-range shots has given rise to the new Trijicon ACOG® 6x48. Powered by Trijicon’s patented fiber optics and tritium-based technology, the new TA648-50 ACOG® reticle features a red chevron aiming point. It also incorporates a bullet drop compensator (BDC) with additional aiming points estimated for trajectory of the .50BMG round out to 1800 meters."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_scope",
+      "mod_scope_000",
+      "mod_scope_001"
+    ],
+    "fleaPriceRoubles": 20000,
+    "handbookPriceRoubles": 27663,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 500
+      }
+    ],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "PEACEKEEPER": {
+        "690c2a76efda1c3d78f26dc6": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 270,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    },
+    "masterySections": [
+      {
+        "Name": "M4",
+        "Templates": [
+          "4b81488c78c8a8ac7d37f9b9"
+        ]
+      }
+    ]
+  },
+  "aad949705aece28fb98b820f": {
+    "itemTplToClone": "5c05293e0db83400232fff80",
+    "parentId": "ASSAULT_SCOPE",
+    "handbookParentId": "MOD_ASSAULT_SCOPE",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "mods/scopes/mgo_308_ch.bundle",
+        "rcid": ""
+      },
+      "Weight": 1.046,
+      "Zooms": [
+        [
+          6
+        ]
+      ],
+      "AimSensitivity": [
+        [
+          0.1
+        ]
+      ],
+      "CalibrationDistances": [
+        [
+          50,
+          100,
+          150,
+          200,
+          250,
+          300,
+          350,
+          400,
+          450
+        ]
+      ],
+      "Slots": [
+        {
+          "_name": "mod_scope",
+          "_id": "507435e69db974766812809e",
+          "_parent": "aad949705aece28fb98b820f",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "58d39d3d86f77445bb794ae7",
+                  "616554fe50224f204c1da2aa",
+                  "5c7d55f52e221644f31bff6a",
+                  "616584766ef05c2ce828ef57",
+                  "577d128124597739d65d0e56",
+                  "615d8d878004cc50514c3233",
+                  "5b31163c5acfc400153b71cb",
+                  "5a33b652c4a28232996e407c",
+                  "5a33b2c9c4a282000c5a9511",
+                  "58d2664f86f7747fec5834f6",
+                  "57ae0171245977343c27bfcf",
+                  "558022b54bdc2dac148b458d",
+                  "58491f3324597764bc48fa02",
+                  "584924ec24597768f12ae244",
+                  "5b30b0dc5acfc400153b7124",
+                  "60a23797a37c940de7062d02",
+                  "5d2da1e948f035477b1ce2ba",
+                  "584984812459776a704a82a6",
+                  "570fd721d2720bc5458b4596",
+                  "64785e7c19d732620e045e15",
+                  "93efffa7844876067d81dca5",
+                  "6655df2d0169bf45a18535c8"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Trijicon ACOG TA648-308 6x32 scope (Black)",
+        "shortName": "TA648-308",
+        "description": "The military’s need for a magnified, self-luminous tactical sight that enhances target identification and increases hit probability on extended-range shots has given rise to the new Trijicon ACOG® 6x48. Powered by Trijicon’s patented fiber optics and tritium-based technology, the new TA648-308 ACOG® reticle features a red chevron aiming point."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_scope",
+      "mod_scope_000",
+      "mod_scope_001"
+    ],
+    "fleaPriceRoubles": 20000,
+    "handbookPriceRoubles": 27663,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 500
+      }
+    ],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "PEACEKEEPER": {
+        "690c2a76efda1c3d78f26dc7": {
+          "barterSettings": {
+            "loyalLevel": 4,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 270,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    },
+    "masterySections": [
+      {
+        "Name": "M4",
+        "Templates": [
+          "4b81488c78c8a8ac7d37f9b9"
+        ]
+      }
+    ]
+  },
+  "08eb2cce6b620c5c8550a0b5": {
+    "itemTplToClone": "5c05293e0db83400232fff80",
+    "parentId": "ASSAULT_SCOPE",
+    "handbookParentId": "MOD_ASSAULT_SCOPE",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "mods/scopes/mgo_308_hs.bundle",
+        "rcid": ""
+      },
+      "Weight": 1.046,
+      "Zooms": [
+        [
+          6
+        ]
+      ],
+      "AimSensitivity": [
+        [
+          0.1
+        ]
+      ],
+      "CalibrationDistances": [
+        [
+          50,
+          100,
+          150,
+          200,
+          250,
+          300,
+          350,
+          400,
+          450
+        ]
+      ],
+      "Slots": [
+        {
+          "_name": "mod_scope",
+          "_id": "e4b02bc3742187eec273c8cb",
+          "_parent": "08eb2cce6b620c5c8550a0b5",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "58d39d3d86f77445bb794ae7",
+                  "616554fe50224f204c1da2aa",
+                  "5c7d55f52e221644f31bff6a",
+                  "616584766ef05c2ce828ef57",
+                  "577d128124597739d65d0e56",
+                  "615d8d878004cc50514c3233",
+                  "5b31163c5acfc400153b71cb",
+                  "5a33b652c4a28232996e407c",
+                  "5a33b2c9c4a282000c5a9511",
+                  "58d2664f86f7747fec5834f6",
+                  "57ae0171245977343c27bfcf",
+                  "558022b54bdc2dac148b458d",
+                  "58491f3324597764bc48fa02",
+                  "584924ec24597768f12ae244",
+                  "5b30b0dc5acfc400153b7124",
+                  "60a23797a37c940de7062d02",
+                  "5d2da1e948f035477b1ce2ba",
+                  "584984812459776a704a82a6",
+                  "570fd721d2720bc5458b4596",
+                  "64785e7c19d732620e045e15",
+                  "93efffa7844876067d81dca5",
+                  "6655df2d0169bf45a18535c8"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Trijicon ACOG TA648-308H 6x32 scope (Black)",
+        "shortName": "TA648-308H",
+        "description": "The military’s need for a magnified, self-luminous tactical sight that enhances target identification and increases hit probability on extended-range shots has given rise to the new Trijicon ACOG® 6x48. Powered by Trijicon’s patented fiber optics and tritium-based technology, the new TA648-308H ACOG® reticle features a red dot aiming point circled by a black \"horseshoe.\" It also incorporates a bullet drop compensator (BDC) with additional aiming points estimated for trajectory of the 7.62mm M80 out to 1200 meters."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_scope",
+      "mod_scope_000",
+      "mod_scope_001"
+    ],
+    "fleaPriceRoubles": 20000,
+    "handbookPriceRoubles": 27663,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 500
+      }
+    ],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "PEACEKEEPER": {
+        "690c2a76efda1c3d78f26dc8": {
+          "barterSettings": {
+            "loyalLevel": 4,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 270,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    },
+    "masterySections": [
+      {
+        "Name": "M4",
+        "Templates": [
+          "4b81488c78c8a8ac7d37f9b9"
+        ]
+      }
+    ]
+  },
+  "cd1f0458b18b79f2da3ad03f": {
+    "itemTplToClone": "5c05293e0db83400232fff80",
+    "parentId": "ASSAULT_SCOPE",
+    "handbookParentId": "MOD_ASSAULT_SCOPE",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "mods/scopes/mgo_556_ch.bundle",
+        "rcid": ""
+      },
+      "Weight": 1.046,
+      "Zooms": [
+        [
+          6
+        ]
+      ],
+      "AimSensitivity": [
+        [
+          0.1
+        ]
+      ],
+      "CalibrationDistances": [
+        [
+          50,
+          100,
+          150,
+          200,
+          250,
+          300,
+          350,
+          400,
+          450
+        ]
+      ],
+      "Slots": [
+        {
+          "_name": "mod_scope",
+          "_id": "0d29d9fa3470a235b77ba284",
+          "_parent": "cd1f0458b18b79f2da3ad03f",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "58d39d3d86f77445bb794ae7",
+                  "616554fe50224f204c1da2aa",
+                  "5c7d55f52e221644f31bff6a",
+                  "616584766ef05c2ce828ef57",
+                  "577d128124597739d65d0e56",
+                  "615d8d878004cc50514c3233",
+                  "5b31163c5acfc400153b71cb",
+                  "5a33b652c4a28232996e407c",
+                  "5a33b2c9c4a282000c5a9511",
+                  "58d2664f86f7747fec5834f6",
+                  "57ae0171245977343c27bfcf",
+                  "558022b54bdc2dac148b458d",
+                  "58491f3324597764bc48fa02",
+                  "584924ec24597768f12ae244",
+                  "5b30b0dc5acfc400153b7124",
+                  "60a23797a37c940de7062d02",
+                  "5d2da1e948f035477b1ce2ba",
+                  "584984812459776a704a82a6",
+                  "570fd721d2720bc5458b4596",
+                  "64785e7c19d732620e045e15",
+                  "93efffa7844876067d81dca5",
+                  "6655df2d0169bf45a18535c8"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Trijicon ACOG TA648 6x32 scope (Black)",
+        "shortName": "TA648",
+        "description": "The military’s need for a magnified, self-luminous tactical sight that enhances target identification and increases hit probability on extended-range shots has given rise to the new Trijicon ACOG® 6x48. Powered by Trijicon’s patented fiber optics and tritium-based technology, the new TA648 ACOG® reticle features a red chevron aiming point. It also incorporates a bullet drop compensator (BDC) with additional aiming points estimated for trajectory of the 5.56mm M855 out to 800 meters."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_scope",
+      "mod_scope_000",
+      "mod_scope_001"
+    ],
+    "fleaPriceRoubles": 20000,
+    "handbookPriceRoubles": 27663,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 500
+      }
+    ],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "PEACEKEEPER": {
+        "690c2a76efda1c3d78f26dc9": {
+          "barterSettings": {
+            "loyalLevel": 4,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 270,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    },
+    "masterySections": [
+      {
+        "Name": "M4",
+        "Templates": [
+          "4b81488c78c8a8ac7d37f9b9"
+        ]
+      }
+    ]
+  },
+  "f5a80c63c2845fbc7c0c00b0": {
+    "itemTplToClone": "5c05293e0db83400232fff80",
+    "parentId": "ASSAULT_SCOPE",
+    "handbookParentId": "MOD_ASSAULT_SCOPE",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "mods/scopes/acog_ta44.bundle",
+        "rcid": ""
+      },
+      "Weight": 1.046,
+      "Zooms": [
+        [
+          1.5
+        ]
+      ],
+      "AimSensitivity": [
+        [
+          0.36
+        ]
+      ],
+      "CalibrationDistances": [
+        [
+          50,
+          100,
+          150,
+          200,
+          250
+        ]
+      ],
+      "Slots": []
+    },
+    "locales": {
+      "en": {
+        "name": "Trijicon ACOG Low Height TA44-C 1.5x16 compact scope",
+        "shortName": "TA44",
+        "description": "The Trijicon ACOG 1.5x16S Scope is a fixed magnification riflescope with an illuminated reticle pattern for use in any lighting conditions. Dual illumination provides two sources of battery-free illumination – fiber optics and tritium. The fiber optics use ambient light to automatically adjust the brightness level and contrast of the reticle to available light conditions."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [
+      "mod_scope",
+      "mod_scope_000",
+      "mod_scope_001"
+    ],
+    "fleaPriceRoubles": 26200,
+    "handbookPriceRoubles": 24000,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 500
+      }
+    ],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "JAEGER": {
+        "690c2a76efda1c3d78f26dca": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 34000,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    },
+    "masterySections": [
+      {
+        "Name": "M4",
+        "Templates": [
+          "4b81488c78c8a8ac7d37f9b9"
+        ]
+      }
+    ]
+  },
+  "797e1ab4422217d7cfe3d299": {
+    "itemTplToClone": "57ac965c24597706be5f975c",
+    "parentId": "ASSAULT_SCOPE",
+    "handbookParentId": "MOD_ASSAULT_SCOPE",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "mods/scopes/elcan_1_5-6.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.715,
+      "AimSensitivity": [
+        [
+          0.5,
+          0.11
+        ],
+        [
+          0.7
+        ]
+      ],
+      "Zooms": [
+        [
+          1.5,
+          6
+        ],
+        [
+          1
+        ]
+      ],
+      "CalibrationDistances": [
+        [
+          50,
+          100,
+          150,
+          200,
+          250,
+          300,
+          350,
+          400
+        ],
+        [
+          50
+        ]
+      ],
+      "Slots": [
+        {
+          "_id": "e92b9186a0f3d76d14a340f4",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_mount",
+          "_parent": "797e1ab4422217d7cfe3d299",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "eeb62fba336b644c26813276"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "831617caf4a91ac3491f90a4",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_tactical",
+          "_parent": "797e1ab4422217d7cfe3d299",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "df76c6ddaa6fd565159b9679"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "ELCAN SpecterDR 1.5x/6x scope",
+        "shortName": "SpecterDR 1.5-6",
+        "description": "The ELCAN SpecterDR 1.5x/6x Legacy is the second evolution in the family of Dual Role Optical Sights. Based upon the battle-proven SpecterDR design, the SpecterDR 1.5x/6x provides higher magnification to enable greater precision and longer engagement ranges, while at the same time providing exceptional field of view in CQB mode."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_scope_000",
+      "mod_scope",
+      "mod_scope_001"
+    ],
+    "fleaPriceRoubles": 42520,
+    "handbookPriceRoubles": 32250,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 950
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 950
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 950
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 950
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 950
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 950
+      }
+    ],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "PEACEKEEPER": {
+        "690c2a76efda1c3d78f26ddf": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 330,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    },
+    "masterySections": [
+      {
+        "Name": "M4",
+        "Templates": [
+          "4b81488c78c8a8ac7d37f9b9"
+        ]
+      }
+    ]
+  },
+  "9936df6f6d9d13591df75e06": {
+    "itemTplToClone": "5b2388675acfc4771e1be0be",
+    "parentId": "55818ae44bdc2dde698b456c",
+    "handbookParentId": "5b5f748386f774093e6cb501",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "mods/scopes/burris_rt6_scope.bundle",
+        "rcid": ""
+      },
+      "AdjustableOpticSensitivity": 0.2597,
+      "AdjustableOpticSensitivityMax": 0.0437,
+      "Weight": 0.493,
+      "CalibrationDistances": [
+        [
+          50,
+          100,
+          150,
+          200,
+          250,
+          300,
+          350,
+          400
+        ]
+      ],
+      "MinMaxFov": {
+        "x": 15.13,
+        "y": 2.55,
+        "z": 5
+      }
+    },
+    "locales": {
+      "en": {
+        "name": "Burris RT-6 1-6x24 30mm riflescope",
+        "shortName": "RT-6",
+        "description": "Speed reigns supreme in three-gun competition. So if you want  to compete, you better be fast on the target and fast to shoot. Race inspired and tactical strong, the new RT-6™ is built for speed, accuracy and easy handling."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_scope_000",
+      "mod_scope"
+    ],
+    "fleaPriceRoubles": 49000,
+    "handbookPriceRoubles": 28000,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 950
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 950
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 950
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 950
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 950
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 950
+      }
+    ],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "BADGER": {
+        "690c2a76efda1c3d78f26de0": {
+          "barterSettings": {
+            "loyalLevel": 2,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 358,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    },
+    "masterySections": [
+      {
+        "Name": "M4",
+        "Templates": [
+          "4b81488c78c8a8ac7d37f9b9"
+        ]
+      }
+    ]
+  },
+  "c5042b1c75088ddfc6c196f4": {
+    "itemTplToClone": "57c5ac0824597754771e88a9",
+    "parentId": "SCOPE",
+    "handbookParentId": "MOD_OPTIC",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "mods/scopes/vortex_golden_eagle.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.841,
+      "AdjustableOpticSensitivity": 0.0183,
+      "AdjustableOpticSensitivityMax": 0.0045,
+      "Zooms": [
+        [
+          15,
+          60
+        ]
+      ],
+      "MinMaxFov": {
+        "x": 1.008,
+        "y": 0.252,
+        "z": 4
+      },
+      "CalibrationDistances": [
+        [
+          100,
+          150,
+          200,
+          250,
+          300,
+          350,
+          400,
+          450,
+          500,
+          550,
+          600,
+          650,
+          700,
+          750,
+          800
+        ]
+      ],
+      "ConflictingItems": [
+        "633ec7c2a6918cb895019c6c",
+        "591c4efa86f7741030027726",
+        "570fd79bd2720bc7458b4583",
+        "570fd6c2d2720bc6458b457f",
+        "558022b54bdc2dac148b458d",
+        "58491f3324597764bc48fa02",
+        "584924ec24597768f12ae244",
+        "5b30b0dc5acfc400153b7124",
+        "60a23797a37c940de7062d02",
+        "5d2da1e948f035477b1ce2ba",
+        "5c0505e00db834001b735073",
+        "609a63b6e2ff132951242d09",
+        "584984812459776a704a82a6",
+        "59f9d81586f7744c7506ee62",
+        "570fd721d2720bc5458b4596",
+        "5c7d55f52e221644f31bff6a",
+        "64785e7c19d732620e045e15",
+        "6165ac8c290d254f5e6b2f6c",
+        "6477772ea8a38bb2050ed4db"
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Vortex Golden Eagle HD 15-60x52 30mm riflescope",
+        "shortName": "Golden Eagle",
+        "description": "The Golden Eagle HD offers a unique set of features specifically designed for F Class and Bench Rest competition shooters. The 15-60x magnification range, ultra-precise 1/8 MOA adjustments and extremely fine, second focal plane reticle options help maximize precision on known-distance long-range targets."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_scope_000",
+      "mod_scope"
+    ],
+    "fleaPriceRoubles": 97600,
+    "handbookPriceRoubles": 70000,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 500
+      }
+    ],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "BADGER": {
+        "690c2a76efda1c3d78f26de1": {
+          "barterSettings": {
+            "loyalLevel": 2,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 304,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    },
+    "masterySections": [
+      {
+        "Name": "M4",
+        "Templates": [
+          "4b81488c78c8a8ac7d37f9b9"
+        ]
+      }
+    ]
+  },
+  "4af1cb09ea310f1fcf94d32a": {
+    "itemTplToClone": "57c5ac0824597754771e88a9",
+    "parentId": "SCOPE",
+    "handbookParentId": "MOD_OPTIC",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "mods/scopes/nightforce_nxs_3_5_25.bundle",
+        "rcid": ""
+      },
+      "AdjustableOpticSensitivity": 0.0786,
+      "AdjustableOpticSensitivityMax": 0.0183,
+      "Weight": 0.85,
+      "Zooms": [
+        [
+          3.5,
+          15
+        ]
+      ],
+      "MinMaxFov": {
+        "x": 4.32,
+        "y": 1.008,
+        "z": 4
+      },
+      "CalibrationDistances": [
+        [
+          100,
+          150,
+          200,
+          250,
+          300,
+          350,
+          400,
+          450,
+          500
+        ]
+      ],
+      "ConflictingItems": [
+        "5a7c74b3e899ef0014332c29",
+        "5bfd4c980db834001b73449d",
+        "55d5f46a4bdc2d1b198b4567",
+        "591c4efa86f7741030027726",
+        "570fd79bd2720bc7458b4583",
+        "64785e7c19d732620e045e15",
+        "570fd6c2d2720bc6458b457f",
+        "558022b54bdc2dac148b458d",
+        "58491f3324597764bc48fa02",
+        "584924ec24597768f12ae244",
+        "5b30b0dc5acfc400153b7124",
+        "6165ac8c290d254f5e6b2f6c",
+        "60a23797a37c940de7062d02",
+        "6477772ea8a38bb2050ed4db",
+        "5d2da1e948f035477b1ce2ba",
+        "5c0505e00db834001b735073",
+        "609a63b6e2ff132951242d09",
+        "584984812459776a704a82a6",
+        "59f9d81586f7744c7506ee62",
+        "570fd721d2720bc5458b4596",
+        "5c7d55f52e221644f31bff6a"
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Nightforce NXS 3.5-15x50 30mm riflescope",
+        "shortName": "NXS 3.5-15",
+        "description": "The Nightforce 3.5-15x50mm riflescope was designed and built to perform in combat. This versatile riflescope provides users with much-needed features and is at home on sniper and special purpose rifles alike."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_scope_000",
+      "mod_scope"
+    ],
+    "fleaPriceRoubles": 97600,
+    "handbookPriceRoubles": 70000,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 500
+      }
+    ],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "BADGER": {
+        "690c2a76efda1c3d78f26de2": {
+          "barterSettings": {
+            "loyalLevel": 2,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 395,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    },
+    "masterySections": [
+      {
+        "Name": "M4",
+        "Templates": [
+          "4b81488c78c8a8ac7d37f9b9"
+        ]
+      }
+    ]
+  },
+  "12f2d58f76f9629580851b6f": {
+    "itemTplToClone": "5d2dc3e548f035404a1a4798",
+    "parentId": "55818add4bdc2d5b648b456f",
+    "handbookParentId": "5b5f740a86f77447ec5d7706",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "mods/scopes/vortex_spitfire_5x.bundle",
+        "rcid": ""
+      },
+      "ConflictingItems": [
+        "6231670f0b8aa5472d060095"
+      ],
+      "ModesCount": [
+        1
+      ],
+      "AimSensitivity": [
+        [
+          0.1675
+        ]
+      ],
+      "Weight": 0.306,
+      "Zooms": [
+        [
+          5
+        ]
+      ],
+      "CalibrationDistances": [
+        [
+          100,
+          150,
+          200,
+          250,
+          300
+        ]
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Vortex Spitfire HD Gen II 5x Prism Scope",
+        "shortName": "Spitfire 5x",
+        "description": "For shooters who need more reach without sacrificing speed, the Spitfire™ HD Gen II is built to excel at mid-range engagements. Its fixed magnification delivers sharp, accurate shots with its etched-glass reticle that stays visible even without illumination."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_scope_000",
+      "mod_scope"
+    ],
+    "fleaPriceRoubles": 47000,
+    "handbookPriceRoubles": 22000,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 500
+      }
+    ],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "BADGER": {
+        "690c2a76efda1c3d78f26de3": {
+          "barterSettings": {
+            "loyalLevel": 1,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 189,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    },
+    "masterySections": [
+      {
+        "Name": "M4",
+        "Templates": [
+          "4b81488c78c8a8ac7d37f9b9"
+        ]
+      }
+    ]
+  },
+  "69674481c529fe53e7000001": {
+    "itemTplToClone": "61714eec290d254f5e6b2ffc",
+    "parentId": "55818ae44bdc2dde698b456c",
+    "handbookParentId": "5b5f748386f774093e6cb501",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "mods/scopes/scope_trijicon_accupower_1_8x.bundle",
+        "rcid": ""
+      },
+      "AdjustableOpticSensitivity": 0.212,
+      "AdjustableOpticSensitivityMax": 0.0265,
+      "Ergonomics": -5,
+      "ConflictingItems": [
+        "591c4efa86f7741030027726",
+        "570fd79bd2720bc7458b4583",
+        "64785e7c19d732620e045e15",
+        "570fd6c2d2720bc6458b457f",
+        "558022b54bdc2dac148b458d",
+        "5b30b0dc5acfc400153b7124",
+        "6165ac8c290d254f5e6b2f6c",
+        "60a23797a37c940de7062d02",
+        "6477772ea8a38bb2050ed4db",
+        "5d2da1e948f035477b1ce2ba",
+        "5c0505e00db834001b735073",
+        "609a63b6e2ff132951242d09",
+        "570fd721d2720bc5458b4596"
+      ],
+      "ModesCount": [
+        1
+      ],
+      "MinMaxFov": {
+        "x": 15.14,
+        "y": 1.89,
+        "z": 4
+      },
+      "AimSensitivity": [
+        [
+          0.08,
+          0.6
+        ]
+      ],
+      "Weight": 0.306,
+      "Zooms": [
+        [
+          1,
+          8
+        ]
+      ],
+      "CalibrationDistances": [
+        [
+          50,
+          100,
+          150,
+          200,
+          250,
+          300,
+          350,
+          400,
+          450
+        ]
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Trijicon Accupower 1-8x28 34mm riflescope",
+        "shortName": "Accupower 1-8x28",
+        "description": "The Trijicon 1-8x28 AccuPower is the versatile riflescope perfect for competitive, tactical, and sporting applications. This is the optic of choice, whether running and gunning, hitting steel, or staring down dangerous game. A true 1x with 8x optical zoom and a first focal plane reticle, it offers both rapid target engagement and long-range precision."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_scope_000",
+      "mod_scope"
+    ],
+    "fleaPriceRoubles": 66000,
+    "handbookPriceRoubles": 44000,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 500
+      }
+    ],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "BADGER": {
+        "696746478f9de73104000001": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 342,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    },
+    "masterySections": [
+      {
+        "Name": "M4",
+        "Templates": [
+          "4b81488c78c8a8ac7d37f9b9"
+        ]
+      }
+    ]
+  },
+  "69685e95d7a97cb3f2000001": {
+    "itemTplToClone": "61714eec290d254f5e6b2ffc",
+    "parentId": "55818ae44bdc2dde698b456c",
+    "handbookParentId": "5b5f748386f774093e6cb501",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "mods/scopes/vortex_eleanor_1_10_blk.bundle",
+        "rcid": ""
+      },
+      "AdjustableOpticSensitivity": 0.2117,
+      "AdjustableOpticSensitivityMax": 0.0211,
+      "Ergonomics": -4,
+      "ConflictingItems": [
+        "591c4efa86f7741030027726",
+        "570fd79bd2720bc7458b4583",
+        "64785e7c19d732620e045e15",
+        "570fd6c2d2720bc6458b457f",
+        "558022b54bdc2dac148b458d",
+        "5b30b0dc5acfc400153b7124",
+        "6165ac8c290d254f5e6b2f6c",
+        "60a23797a37c940de7062d02",
+        "6477772ea8a38bb2050ed4db",
+        "5d2da1e948f035477b1ce2ba",
+        "5c0505e00db834001b735073",
+        "609a63b6e2ff132951242d09",
+        "570fd721d2720bc5458b4596"
+      ],
+      "ModesCount": [
+        1
+      ],
+      "MinMaxFov": {
+        "x": 15.12,
+        "y": 1.51,
+        "z": 4
+      },
+      "AimSensitivity": [
+        [
+          0.075,
+          0.6
+        ]
+      ],
+      "Weight": 0.532,
+      "Zooms": [
+        [
+          1,
+          10
+        ]
+      ],
+      "CalibrationDistances": [
+        [
+          50,
+          100,
+          150,
+          200,
+          250,
+          300,
+          350,
+          400,
+          450
+        ]
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Vortex \"Eleanor\" AMG 1-10x24 34mm riflescope (Black)",
+        "shortName": "Eleanor 1-10x24",
+        "description": "The Eleanor AMG 1-10x24 is a compact, ultra-durable optic built for elite operators, delivering exceptional clarity on short-barreled carbines while preserving rail space for accessories."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_scope_000",
+      "mod_scope"
+    ],
+    "fleaPriceRoubles": 81000,
+    "handbookPriceRoubles": 52000,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 500
+      }
+    ],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "BADGER": {
+        "696860f7d7a97cb3f2000002": {
+          "barterSettings": {
+            "loyalLevel": 2,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 351,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    },
+    "masterySections": [
+      {
+        "Name": "M4",
+        "Templates": [
+          "4b81488c78c8a8ac7d37f9b9"
+        ]
+      }
+    ]
+  },
+  "6968615ed7a97cb3f2000004": {
+    "itemTplToClone": "61714eec290d254f5e6b2ffc",
+    "parentId": "55818ae44bdc2dde698b456c",
+    "handbookParentId": "5b5f748386f774093e6cb501",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "mods/scopes/vortex_eleanor_1_10_fde.bundle",
+        "rcid": ""
+      },
+      "AdjustableOpticSensitivity": 0.2117,
+      "AdjustableOpticSensitivityMax": 0.0211,
+      "Ergonomics": -4,
+      "ConflictingItems": [
+        "591c4efa86f7741030027726",
+        "570fd79bd2720bc7458b4583",
+        "64785e7c19d732620e045e15",
+        "570fd6c2d2720bc6458b457f",
+        "558022b54bdc2dac148b458d",
+        "5b30b0dc5acfc400153b7124",
+        "6165ac8c290d254f5e6b2f6c",
+        "60a23797a37c940de7062d02",
+        "6477772ea8a38bb2050ed4db",
+        "5d2da1e948f035477b1ce2ba",
+        "5c0505e00db834001b735073",
+        "609a63b6e2ff132951242d09",
+        "570fd721d2720bc5458b4596"
+      ],
+      "ModesCount": [
+        1
+      ],
+      "MinMaxFov": {
+        "x": 15.12,
+        "y": 1.51,
+        "z": 4
+      },
+      "AimSensitivity": [
+        [
+          0.075,
+          0.6
+        ]
+      ],
+      "Weight": 0.532,
+      "Zooms": [
+        [
+          1,
+          10
+        ]
+      ],
+      "CalibrationDistances": [
+        [
+          50,
+          100,
+          150,
+          200,
+          250,
+          300,
+          350,
+          400,
+          450
+        ]
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Vortex \"Eleanor\" AMG 1-10x24 34mm riflescope (FDE)",
+        "shortName": "Eleanor 1-10x24",
+        "description": "The Eleanor AMG 1-10x24 is a compact, ultra-durable optic built for elite operators, delivering exceptional clarity on short-barreled carbines while preserving rail space for accessories."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_scope_000",
+      "mod_scope"
+    ],
+    "fleaPriceRoubles": 79000,
+    "handbookPriceRoubles": 53000,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 500
+      }
+    ],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "BADGER": {
+        "69686132d7a97cb3f2000003": {
+          "barterSettings": {
+            "loyalLevel": 2,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 353,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    },
+    "masterySections": [
+      {
+        "Name": "M4",
+        "Templates": [
+          "4b81488c78c8a8ac7d37f9b9"
+        ]
+      }
+    ]
+  },
+  "696c6554f59b16be98000001": {
+    "itemTplToClone": "676175789dcee773150c6925",
+    "parentId": "55818ae44bdc2dde698b456c",
+    "handbookParentId": "5b5f748386f774093e6cb501",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "mods/scopes/leupold_mk5_5_25_mil_fde.bundle",
+        "rcid": ""
+      },
+      "AdjustableOpticSensitivity": 0.0536,
+      "AdjustableOpticSensitivityMax": 0.0107,
+      "Ergonomics": -9,
+      "ConflictingItems": [
+        "591c4efa86f7741030027726",
+        "570fd79bd2720bc7458b4583",
+        "64785e7c19d732620e045e15",
+        "570fd6c2d2720bc6458b457f",
+        "558022b54bdc2dac148b458d",
+        "58491f3324597764bc48fa02",
+        "584924ec24597768f12ae244",
+        "5b30b0dc5acfc400153b7124",
+        "6165ac8c290d254f5e6b2f6c",
+        "60a23797a37c940de7062d02",
+        "6477772ea8a38bb2050ed4db",
+        "5d2da1e948f035477b1ce2ba",
+        "5c0505e00db834001b735073",
+        "609a63b6e2ff132951242d09",
+        "584984812459776a704a82a6",
+        "59f9d81586f7744c7506ee62",
+        "570fd721d2720bc5458b4596",
+        "5c7d55f52e221644f31bff6a"
+      ],
+      "ModesCount": [
+        1
+      ],
+      "MinMaxFov": {
+        "x": 3.03,
+        "y": 0.606,
+        "z": 4
+      },
+      "AimSensitivity": [
+        [
+          0.07,
+          0.033
+        ]
+      ],
+      "Weight": 0.85,
+      "Zooms": [
+        [
+          5,
+          25
+        ]
+      ],
+      "CalibrationDistances": [
+        [
+          50,
+          100,
+          150,
+          200,
+          250,
+          300,
+          350,
+          400,
+          450
+        ]
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Leupold Mark 5HD 5-25x56mm 35mm riflescope (Mil-FDE)",
+        "shortName": "Mark 5HD 5-25x56",
+        "description": "The Mark 5HD 5-25x56 riflescope is known for being a lighter and more efficient optic than other scopes in its class. Featuring optical glass, full multi-coated lenses and an advanced light management system, the scope offers low-glare, high-contrast imaging. Installed on 35mm ring mounts. Manufactured by Leupold. Flat Dark Earth version."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_scope_000",
+      "mod_scope"
+    ],
+    "fleaPriceRoubles": 58200,
+    "handbookPriceRoubles": 102529,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 500
+      }
+    ],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "BADGER": {
+        "696c667af59b16be98000002": {
+          "barterSettings": {
+            "loyalLevel": 2,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 400,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    },
+    "masterySections": [
+      {
+        "Name": "M4",
+        "Templates": [
+          "4b81488c78c8a8ac7d37f9b9"
+        ]
+      }
+    ]
+  },
+  "697ef93492eab04911000001": {
+    "itemTplToClone": "61714eec290d254f5e6b2ffc",
+    "parentId": "55818ae44bdc2dde698b456c",
+    "handbookParentId": "5b5f748386f774093e6cb501",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "mods/scopes/leupold_cqbss_1_1_8.bundle",
+        "rcid": ""
+      },
+      "AdjustableOpticSensitivity": 0.1925,
+      "AdjustableOpticSensitivityMax": 0.0265,
+      "Ergonomics": -4.5,
+      "ConflictingItems": [
+        "591c4efa86f7741030027726",
+        "570fd79bd2720bc7458b4583",
+        "64785e7c19d732620e045e15",
+        "570fd6c2d2720bc6458b457f",
+        "558022b54bdc2dac148b458d",
+        "5b30b0dc5acfc400153b7124",
+        "6165ac8c290d254f5e6b2f6c",
+        "60a23797a37c940de7062d02",
+        "6477772ea8a38bb2050ed4db",
+        "5d2da1e948f035477b1ce2ba",
+        "5c0505e00db834001b735073",
+        "609a63b6e2ff132951242d09",
+        "570fd721d2720bc5458b4596"
+      ],
+      "ModesCount": [
+        1
+      ],
+      "MinMaxFov": {
+        "x": 13.75,
+        "y": 1.89,
+        "z": 4
+      },
+      "AimSensitivity": [
+        [
+          0.08,
+          0.57
+        ]
+      ],
+      "Weight": 0.66,
+      "Zooms": [
+        [
+          1.1,
+          8
+        ]
+      ],
+      "CalibrationDistances": [
+        [
+          50,
+          100,
+          150,
+          200,
+          250,
+          300,
+          350,
+          400,
+          450
+        ]
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Leupold Mark 8 CQBSS 1.1-8x28 34mm riflescope",
+        "shortName": "CQBSS 1-8x28",
+        "description": "From close quarters to long-range engagements, the Mark 8 CQBSS 1.1-8x24mm incorporates everything military, law enforcement, and professional shooters need into one extremely versatile riflescope."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_scope_000",
+      "mod_scope"
+    ],
+    "fleaPriceRoubles": 54000,
+    "handbookPriceRoubles": 45000,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 500
+      }
+    ],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "BADGER": {
+        "69817e44ee9b6f2ceb000003": {
+          "barterSettings": {
+            "loyalLevel": 2,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 350,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    },
+    "masterySections": [
+      {
+        "Name": "M4",
+        "Templates": [
+          "4b81488c78c8a8ac7d37f9b9"
+        ]
+      }
+    ]
+  },
+  "69817cd3ee9b6f2ceb000001": {
+    "itemTplToClone": "61714eec290d254f5e6b2ffc",
+    "parentId": "55818ae44bdc2dde698b456c",
+    "handbookParentId": "5b5f748386f774093e6cb501",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "mods/scopes/nightforce_atacr_1_8x_f1.bundle",
+        "rcid": ""
+      },
+      "AdjustableOpticSensitivity": 0.2117,
+      "AdjustableOpticSensitivityMax": 0.0265,
+      "Ergonomics": -5,
+      "ConflictingItems": [
+        "591c4efa86f7741030027726",
+        "570fd79bd2720bc7458b4583",
+        "64785e7c19d732620e045e15",
+        "570fd6c2d2720bc6458b457f",
+        "558022b54bdc2dac148b458d",
+        "5b30b0dc5acfc400153b7124",
+        "6165ac8c290d254f5e6b2f6c",
+        "60a23797a37c940de7062d02",
+        "6477772ea8a38bb2050ed4db",
+        "5d2da1e948f035477b1ce2ba",
+        "5c0505e00db834001b735073",
+        "609a63b6e2ff132951242d09",
+        "570fd721d2720bc5458b4596"
+      ],
+      "ModesCount": [
+        1
+      ],
+      "MinMaxFov": {
+        "x": 15.12,
+        "y": 1.89,
+        "z": 4
+      },
+      "AimSensitivity": [
+        [
+          0.08,
+          0.6
+        ]
+      ],
+      "Weight": 0.595,
+      "Zooms": [
+        [
+          1,
+          8
+        ]
+      ],
+      "CalibrationDistances": [
+        [
+          50,
+          100,
+          150,
+          200,
+          250,
+          300,
+          350,
+          400,
+          450
+        ]
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Nightforce ATACR F1 1-8x24mm 34mm riflescope",
+        "shortName": "ATACR 1-8x",
+        "description": "From close quarters to long-range engagements, the Mark 8 CQBSS 1.1-8x24mm incorporates everything military, law enforcement, and professional shooters need into one extremely versatile riflescope."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_scope_000",
+      "mod_scope"
+    ],
+    "fleaPriceRoubles": 65000,
+    "handbookPriceRoubles": 48000,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 500
+      }
+    ],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "BADGER": {
+        "69817d6eee9b6f2ceb000002": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 337,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    },
+    "masterySections": [
+      {
+        "Name": "M4",
+        "Templates": [
+          "4b81488c78c8a8ac7d37f9b9"
+        ]
+      }
+    ]
+  },
+  "698281fd81a46da878000001": {
+    "itemTplToClone": "61714eec290d254f5e6b2ffc",
+    "parentId": "55818ae44bdc2dde698b456c",
+    "handbookParentId": "5b5f748386f774093e6cb501",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "mods/scopes/kahles_k624i.bundle",
+        "rcid": ""
+      },
+      "AdjustableOpticSensitivity": 0.0315,
+      "AdjustableOpticSensitivityMax": 0.007,
+      "Ergonomics": -8,
+      "ConflictingItems": [
+        "591c4efa86f7741030027726",
+        "570fd79bd2720bc7458b4583",
+        "64785e7c19d732620e045e15",
+        "570fd6c2d2720bc6458b457f",
+        "558022b54bdc2dac148b458d",
+        "5b30b0dc5acfc400153b7124",
+        "6165ac8c290d254f5e6b2f6c",
+        "60a23797a37c940de7062d02",
+        "6477772ea8a38bb2050ed4db",
+        "5d2da1e948f035477b1ce2ba",
+        "5c0505e00db834001b735073",
+        "609a63b6e2ff132951242d09",
+        "570fd721d2720bc5458b4596"
+      ],
+      "ModesCount": [
+        1
+      ],
+      "MinMaxFov": {
+        "x": 2.25,
+        "y": 0.5,
+        "z": 4
+      },
+      "Weight": 0.95,
+      "Zooms": [
+        [
+          6,
+          24
+        ]
+      ],
+      "CalibrationDistances": [
+        [
+          50,
+          100,
+          150,
+          200,
+          250,
+          300,
+          350,
+          400,
+          450
+        ]
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Kahles K624i 6-24x56mm 34mm riflescope",
+        "shortName": "K624i 6-24x",
+        "description": "The K624i offers unparalleled optical clarity in a small package."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_scope_000",
+      "mod_scope"
+    ],
+    "fleaPriceRoubles": 72000,
+    "handbookPriceRoubles": 50000,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 500
+      }
+    ],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "BADGER": {
+        "6982834481a46da878000002": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 365,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    },
+    "masterySections": [
+      {
+        "Name": "M4",
+        "Templates": [
+          "4b81488c78c8a8ac7d37f9b9"
+        ]
+      }
+    ]
+  },
+  "69a7ca431422246fc7000001": {
+    "itemTplToClone": "676175789dcee773150c6925",
+    "parentId": "55818ae44bdc2dde698b456c",
+    "handbookParentId": "5b5f748386f774093e6cb501",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "mods/scopes/leupold_mk5_3_6_18x_black.bundle",
+        "rcid": ""
+      },
+      "AdjustableOpticSensitivity": 0.074,
+      "AdjustableOpticSensitivityMax": 0.0148,
+      "Ergonomics": -7,
+      "ModesCount": [
+        1
+      ],
+      "MinMaxFov": {
+        "x": 4.208,
+        "y": 0.841,
+        "z": 4
+      },
+      "Weight": 0.737,
+      "Zooms": [
+        [
+          3.6,
+          18
+        ]
+      ],
+      "CalibrationDistances": [
+        [
+          50,
+          100,
+          150,
+          200,
+          250,
+          300,
+          350,
+          400,
+          450
+        ]
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Leupold Mark 5HD 3.6-18x44mm 35mm riflescope",
+        "shortName": "Mark 5HD 3.6-18x44",
+        "description": "Pick up a Mark 5HD 3.6-18x44mm and you'll feel the difference. It's up to 20 ounces lighter than other riflescopes in its class, giving you an advantage in the field or at the range."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_scope_000",
+      "mod_scope"
+    ],
+    "fleaPriceRoubles": 81500,
+    "handbookPriceRoubles": 65000,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 500
+      }
+    ],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "BADGER": {
+        "69a7ca431422246fc7000002": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 379,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    },
+    "masterySections": [
+      {
+        "Name": "M4",
+        "Templates": [
+          "4b81488c78c8a8ac7d37f9b9"
+        ]
+      }
+    ]
+  },
+  "69a7ca431422246fc7000003": {
+    "itemTplToClone": "676175789dcee773150c6925",
+    "parentId": "55818ae44bdc2dde698b456c",
+    "handbookParentId": "5b5f748386f774093e6cb501",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "mods/scopes/leupold_mk5_3_6_18x_fde.bundle",
+        "rcid": ""
+      },
+      "AdjustableOpticSensitivity": 0.074,
+      "AdjustableOpticSensitivityMax": 0.0148,
+      "Ergonomics": -7,
+      "ModesCount": [
+        1
+      ],
+      "MinMaxFov": {
+        "x": 4.208,
+        "y": 0.841,
+        "z": 4
+      },
+      "Weight": 0.737,
+      "Zooms": [
+        [
+          3.6,
+          18
+        ]
+      ],
+      "CalibrationDistances": [
+        [
+          50,
+          100,
+          150,
+          200,
+          250,
+          300,
+          350,
+          400,
+          450
+        ]
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Leupold Mark 5HD 3.6-18x44mm 35mm riflescope (FDE)",
+        "shortName": "Mark 5HD 3.6-18x44",
+        "description": "Pick up a Mark 5HD 3.6-18x44mm and you'll feel the difference. It's up to 20 ounces lighter than other riflescopes in its class, giving you an advantage in the field or at the range."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_scope_000",
+      "mod_scope"
+    ],
+    "fleaPriceRoubles": 81500,
+    "handbookPriceRoubles": 65000,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 500
+      }
+    ],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "BADGER": {
+        "69a7ca431422246fc7000004": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 368,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    },
+    "masterySections": [
+      {
+        "Name": "M4",
+        "Templates": [
+          "4b81488c78c8a8ac7d37f9b9"
+        ]
+      }
+    ]
+  },
+  "69a7ca431422246fc7000005": {
+    "itemTplToClone": "61714eec290d254f5e6b2ffc",
+    "parentId": "55818ae44bdc2dde698b456c",
+    "handbookParentId": "5b5f748386f774093e6cb501",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "mods/scopes/nightforce_atacr_4_20x_f1.bundle",
+        "rcid": ""
+      },
+      "AdjustableOpticSensitivity": 0.0529,
+      "AdjustableOpticSensitivityMax": 0.0106,
+      "ConflictingItems": [
+        "591c4efa86f7741030027726",
+        "570fd79bd2720bc7458b4583",
+        "64785e7c19d732620e045e15",
+        "570fd6c2d2720bc6458b457f",
+        "558022b54bdc2dac148b458d",
+        "5b30b0dc5acfc400153b7124",
+        "6165ac8c290d254f5e6b2f6c",
+        "60a23797a37c940de7062d02",
+        "6477772ea8a38bb2050ed4db",
+        "5d2da1e948f035477b1ce2ba",
+        "5c0505e00db834001b735073",
+        "609a63b6e2ff132951242d09",
+        "570fd721d2720bc5458b4596"
+      ],
+      "ModesCount": [
+        1
+      ],
+      "MinMaxFov": {
+        "x": 3.78,
+        "y": 0.756,
+        "z": 4
+      },
+      "Weight": 0.998,
+      "Zooms": [
+        [
+          4,
+          20
+        ]
+      ],
+      "CalibrationDistances": [
+        [
+          50,
+          100,
+          150,
+          200,
+          250,
+          300,
+          350,
+          400,
+          450
+        ]
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Nightforce ATACR F1 4-20x50mm 34mm riflescope",
+        "shortName": "ATACR F1 4-20x50mm",
+        "description": "The Nightforce ATACR 4-20x50mm F1 is an excellent choice for mid-range or designated marksmen rifles. This riflescope incorporates ED glass and 130 MOA/ 38 MRAD of elevation adjustments, in a more compact size than other riflescopes."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_scope_000",
+      "mod_scope"
+    ],
+    "fleaPriceRoubles": 76000,
+    "handbookPriceRoubles": 60000,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 500
+      }
+    ],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "BADGER": {
+        "69a7ca431422246fc7000006": {
+          "barterSettings": {
+            "loyalLevel": 2,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 401,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    },
+    "masterySections": [
+      {
+        "Name": "M4",
+        "Templates": [
+          "4b81488c78c8a8ac7d37f9b9"
+        ]
+      }
+    ]
+  },
+  "69a7ca431422246fc7000007": {
+    "itemTplToClone": "61714eec290d254f5e6b2ffc",
+    "parentId": "55818ae44bdc2dde698b456c",
+    "handbookParentId": "5b5f748386f774093e6cb501",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "mods/scopes/nightforce_atacr_4-16x_f1.bundle",
+        "rcid": ""
+      },
+      "AdjustableOpticSensitivity": 0.0529,
+      "AdjustableOpticSensitivityMax": 0.0132,
+      "Ergonomics": -8,
+      "ConflictingItems": [
+        "591c4efa86f7741030027726",
+        "570fd79bd2720bc7458b4583",
+        "64785e7c19d732620e045e15",
+        "570fd6c2d2720bc6458b457f",
+        "558022b54bdc2dac148b458d",
+        "5b30b0dc5acfc400153b7124",
+        "6165ac8c290d254f5e6b2f6c",
+        "60a23797a37c940de7062d02",
+        "6477772ea8a38bb2050ed4db",
+        "5d2da1e948f035477b1ce2ba",
+        "5c0505e00db834001b735073",
+        "609a63b6e2ff132951242d09",
+        "570fd721d2720bc5458b4596"
+      ],
+      "ModesCount": [
+        1
+      ],
+      "MinMaxFov": {
+        "x": 3.78,
+        "y": 0.945,
+        "z": 4
+      },
+      "Weight": 0.85,
+      "Zooms": [
+        [
+          4,
+          16
+        ]
+      ],
+      "CalibrationDistances": [
+        [
+          50,
+          100,
+          150,
+          200,
+          250,
+          300,
+          350,
+          400,
+          450
+        ]
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Nightforce ATACR F1 4-16x42mm 34mm riflescope",
+        "shortName": "ATACR F1 4-16x42mm",
+        "description": "The Nightforce ATACR 4-16x42mm F1 is the ideal optic for precision semi-automatic rifles. The compact and lightweight design coupled with exceptional optical clarity gives shooters the ability to quickly identify and engage multiple targets."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_scope_000",
+      "mod_scope"
+    ],
+    "fleaPriceRoubles": 68000,
+    "handbookPriceRoubles": 54000,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 500
+      }
+    ],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "BADGER": {
+        "69a7ca431422246fc7000008": {
+          "barterSettings": {
+            "loyalLevel": 2,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 398,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    },
+    "masterySections": [
+      {
+        "Name": "M4",
+        "Templates": [
+          "4b81488c78c8a8ac7d37f9b9"
+        ]
+      }
+    ]
+  }
+}

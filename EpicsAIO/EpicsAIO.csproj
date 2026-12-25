@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>EpicsAIO</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <OutputType>Library</OutputType>
+    <Version>5.0.5</Version>
+    <!-- The two lines below will set the output path for the binaries -->
+    <OutputPath>bin\$(Configuration)\$(ProjectName)\$(AssemblyName)-$(Version)\</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <AssemblyName>EpicsAIO</AssemblyName>
+  </PropertyGroup>
+
+  <!-- Default: NuGet packages for SPT 5.0 -->
+  <ItemGroup Condition="'$(UseLocalSpt)' != 'true'">
+    <PackageReference Include="WTT-ServerCommonLib" Version="4.0.0" />
+  </ItemGroup>
+
+  <!-- -p:UseLocalSpt=true -p:SPTPath=... -p:WttDll=...: build against an SPT 5.0 install and the WTT-CommonLib 4.0.0 release -->
+  <ItemGroup Condition="'$(UseLocalSpt)' == 'true'">
+    <Reference Include="$(SPTPath)/SPT_Runtime/SPTarkov.*.dll;$(SPTPath)/SPT_Runtime/SemanticVersioning.dll;$(SPTPath)/SPT_Runtime/0Harmony.dll;$(SPTPath)/SPT_Runtime/JetBrains.Annotations.dll;$(SPTPath)/SPT_Runtime/FastCloner.dll" Private="false" />
+    <Reference Include="$(WttDll)" Private="false" />
+  </ItemGroup>
+
+  <!-- Files that aren't in this repo come from the original, see get-original.proj -->
+  <Target Name="CheckOriginal" BeforeTargets="CollectPackageReferences;CoreCompile" Condition="!Exists('../original/EpicsAIO')">
+    <Error Text="Run this first: dotnet msbuild get-original.proj" />
+  </Target>
+  <ItemGroup>
+    <Changed Include="**/*.cs" Exclude="bin/**;obj/**;original/**;UIFixes.Server/**" />
+    <Compile Include="../original/EpicsAIO/**/*.cs" Exclude="@(Changed->'../original/EpicsAIO/%(Identity)')" />
+  </ItemGroup>
+
+</Project>
